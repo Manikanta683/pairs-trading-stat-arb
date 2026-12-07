@@ -1,0 +1,5 @@
+ticker_x,ticker_y,correlation,hedge_ratio,adf_statistic,adf_pvalue,half_life_days
+ICICIBANK.NS,SBIN.NS,0.574,1.101,-2.875,0.0483,24.0
+AXISBANK.NS,SBIN.NS,0.556,1.011,-2.153,0.2238,47.8
+TCS.NS,INFY.NS,0.717,0.827,-1.848,0.3571,62.8
+ICICIBANK.NS,AXISBANK.NS,0.622,0.966,-1.826,0.3675,56.3
